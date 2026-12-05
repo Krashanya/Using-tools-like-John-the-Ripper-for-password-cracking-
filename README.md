@@ -55,6 +55,8 @@ john --show myhashes.txt
 
 ## OUTPUT:
 Cracked Passwords from Hash File
+
+
 <img width="550" height="115" alt="image" src="https://github.com/user-attachments/assets/5322bf5a-5f95-4d54-be55-c3aef69553e8" />
 
 <img width="672" height="167" alt="image" src="https://github.com/user-attachments/assets/257b30f2-105f-47e8-a7d3-8da6ac5c4a98" />
