@@ -55,6 +55,11 @@ john --show myhashes.txt
 
 ## OUTPUT:
 Cracked Passwords from Hash File
+<img width="550" height="115" alt="image" src="https://github.com/user-attachments/assets/5322bf5a-5f95-4d54-be55-c3aef69553e8" />
+
+<img width="672" height="167" alt="image" src="https://github.com/user-attachments/assets/257b30f2-105f-47e8-a7d3-8da6ac5c4a98" />
+
+<img width="767" height="110" alt="image" src="https://github.com/user-attachments/assets/9f18d2d5-f028-4b0f-acdd-1d527e5971db" />
 
 ## RESULT:
 The password hashes were successfully cracked using John the Ripper.
